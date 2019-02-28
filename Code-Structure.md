@@ -1,0 +1,1 @@
+Source code consists verity of classes, components and other details. We are defying some guideline to help improve the consistency. 
